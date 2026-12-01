@@ -23,8 +23,11 @@ format:
       data-background-size: contain
       smaller: true
       widescreen: true
-    monofontoptions: 'Scale=1'
 ---
+
+pre code {
+  font-size: 3em;
+}
 
 ```{r, include=FALSE}
 library(tidyverse)
